@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HEAT REPLAY Publisher</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #dc2626;
+      --accent-hover: #b91c1c;
+      --radius: 12px;
+      --max-w: 720px;
+      --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      font-family: var(--font);
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--text);
+      background: var(--bg);
+    }
+
+    main {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 36px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+
+    nav {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 18px;
+      line-height: 1.35;
+    }
+
+    p { margin: 0 0 14px; }
+
+    ul {
+      margin: 0 0 16px;
+      padding-left: 20px;
+    }
+
+    li { margin-bottom: 8px; }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    a:hover {
+      color: var(--accent-hover);
+      text-decoration: underline;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 15px;
+      margin-bottom: 24px;
+    }
+
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 14px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    @media (max-width: 600px) {
+      body { padding: 16px 12px; }
+      main { padding: 22px 18px; }
+      h1 { font-size: 23px; }
+    }
+  </style>
+</head>
+<body>
+  <main id="app-home">
+    <nav aria-label="Primary navigation">
+      <a id="nav-home" href="./">Home</a>
+      <a id="nav-privacy" href="privacy.html">Privacy Policy</a>
+    </nav>
+
+    <h1>HEAT REPLAY Publisher</h1>
+    <p class="subtitle">Internal publishing utility for HEAT REPLAY YouTube channels.</p>
+
+    <p>
+      <strong>HEAT REPLAY Publisher</strong> is an internal desktop and server automation tool operated
+      exclusively by the owner of the <strong>HEAT REPLAY</strong> YouTube channels to upload and
+      schedule the owner's own YouTube Shorts via the YouTube Data API.
+    </p>
+
+    <h2>Owned Channels</h2>
+    <ul>
+      <li>
+        English channel:
+        <a id="channel-en" href="https://www.youtube.com/@ReplayHeateng" target="_blank" rel="noopener noreferrer">@ReplayHeateng</a>
+      </li>
+      <li>
+        Russian channel:
+        <a id="channel-ru" href="https://www.youtube.com/@ReplayHeatru" target="_blank" rel="noopener noreferrer">@ReplayHeatru</a>
+      </li>
+    </ul>
+
+    <h2>Scope &amp; Access</h2>
+    <ul>
+      <li>Used strictly for publishing and managing Shorts owned by HEAT REPLAY.</li>
+      <li>Not offered as a public service and does not support third-party or external user logins.</li>
+      <li>OAuth tokens remain stored locally on the channel owner's machine.</li>
+    </ul>
+
+    <h2>Policies &amp; Contact</h2>
+    <p>
+      Privacy Policy: <a id="privacy-link" href="privacy.html">privacy.html</a><br>
+      Contact: <a id="contact-email" href="mailto:heatreplayeng@gmail.com">heatreplayeng@gmail.com</a>
+    </p>
+
+    <footer>
+      <span>HEAT REPLAY Publisher</span>
+      <span><a id="footer-privacy" href="privacy.html">Privacy Policy</a></span>
+    </footer>
+  </main>
+</body>
+</html>
